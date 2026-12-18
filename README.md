@@ -4,9 +4,9 @@ English: [README.en.md](README.en.md)
 
 一份只收**热门**的视频相关 Skill 与提示词的精选索引——**500 星起步**，低于 500 星不收录。
 
-收两类东西：**视频 Skill**（Claude Code、Codex、通用 agent 都算，要求开源许可证 + 可确认的 `SKILL.md`）和**视频提示词库**（Sora、Veo、可灵、即梦 Seedance、Runway 等模型的提示词合集，只放链接不转载）。每条固定字段：一句话用途、渲染栈或覆盖模型、安装命令或用法、许可证、star 数（2026-12-17 快照）。
+收两类东西：**视频 Skill**（Claude Code、Codex、通用 agent 都算，要求开源许可证 + 可确认的 `SKILL.md`）和**视频提示词库**（Sora、Veo、可灵、即梦 Seedance、Runway 等模型的提示词合集，只放链接不转载）。每条固定字段：一句话用途、渲染栈或覆盖模型、安装命令或用法、许可证、star 数（2026-12-17 快照，2026-12-18 新增 2 条为当日数）。
 
-## ⚡ 速览全部 38 个（按 star 降序）
+## ⚡ 速览全部 40 个（按 star 降序）
 
 分类：**①** 用代码出片 · **②** 产品片/成片编辑 · **③** 调用外部视频模型 · **④** 提示词库
 
@@ -17,6 +17,7 @@ English: [README.en.md](README.en.md)
 | ② | [browser-use/video-use](https://github.com/browser-use/video-use) | 用编码 Agent 剪成片：精剪、字幕、调色、叠加动画 | 32.4k | MIT |
 | ① | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 43 种影片风格图册，按风格名生成 | 30.4k | MIT |
 | ① | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Remotion 电影感产品宣传片：152 张镜头配方卡 + 生产级模板 | 27.5k | Apache-2.0 |
+| ② | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 逆向拆解任意视频：逐镜头判定实拍/AI/代码并给出复刻方案 | 20.0k | Apache-2.0 |
 | ④ | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Opus 5.5 热门视频与背后提示词合集：703 条提示词、418 个在线复刻 | 17.9k | MIT |
 | ② | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 本地 FFmpeg 剪辑 Skill：41 个工具 + MCP，无云无 API key | 17.3k | MIT |
 | ① | [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | 脚本转火柴人动画视频：20+ 风格，带配音字幕音效 | 12.2k | MIT |
@@ -39,6 +40,7 @@ English: [README.en.md](README.en.md)
 | ④ | [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | 1000+ Seedance 案例、跨模型复测、模板与可安装 Skills | 2.9k | MIT + CC BY 4.0 |
 | ③ | [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | 一张照片加一句话，生成带 AI 数字人的完整口播视频 | 2.4k | MIT |
 | ④ | [YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | 2000+ Seedance 2.0 视频提示词精选 | 2.3k | CC BY 4.0 |
+| ① | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 种 C++ 3D 动画风格 + 15 部长片，挑风格改代码出片 | 2.2k | MIT |
 | ① | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) | 给成片加运动图形 B-roll（Claude Code / Codex） | 1.8k | MIT |
 | ③ | [0xsline/short-drama](https://github.com/0xsline/short-drama) | 短剧剧本全流程：选题→分集→自检→合规→出海 | 1.8k | MIT |
 | ③ | [zhanghao123vip/ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) | 21 题材 AI 漫剧全流程 skill | 1.2k | MIT |
@@ -56,7 +58,7 @@ English: [README.en.md](README.en.md)
 ### ① 用代码出片
 
 <details>
-<summary><b>展开 13 条：用途 / 渲染栈或覆盖模型 / 安装或用法 / 许可证</b></summary>
+<summary><b>展开 14 条：用途 / 渲染栈或覆盖模型 / 安装或用法 / 许可证</b></summary>
 
 | 仓库 | 用途 | 渲染栈 / 覆盖模型 | 安装 / 用法 | License |
 | --- | --- | --- | --- | --- |
@@ -70,6 +72,7 @@ English: [README.en.md](README.en.md)
 | [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | Browser motion-graphics skill: HTML/GSAP compositions exported via Node+Puppeteer+FFmpeg, single index.html output.<br>浏览器动态图形 skill，HTML/GSAP 构图，Node+Puppeteer+FFmpeg 导出，单 index.html 输出。 | HTML / GSAP + Puppeteer + FFmpeg | `/plugin marketplace add bangtutorial/bang-motion` 后 `/plugin install bang-motion@bang-motion` | MIT |
 | [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | Starter kit for hand-painted cartoons: p5.js + p5.brush, the Clawd character, 31 acted emotions.<br>手绘动画底板：p5.js + p5.brush、Clawd 角色、31 种表演情绪。 | p5.js（p5.brush）+ Playwright + ffmpeg | 见原仓库 README | MIT |
 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 56 motion, animation and video skills in 19 installable packs across Remotion/GSAP/Three.js/Manim/JS Canvas.<br>56 个动效/动画/视频 skill，19 个可安装包，覆盖 Remotion/GSAP/Three.js/Manim/JS Canvas。 | Remotion / GSAP / Three.js / Manim / JS Canvas | `npx skills add iart-ai/motion-skills` | MIT |
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Each style ships a 6-second film, a look recipe and the C++ source; the code-to-video-cpp skill guides the agent to pick a style, adapt the scene and render frame by frame.<br>每种风格附 6 秒成片、风格配方与 C++ 源码；code-to-video-cpp skill 引导 Agent 选风格、改场景、逐帧渲染成片。 | C++ 逐帧渲染 | 给 Agent 发仓库链接 + 故事（见原仓库 README 示例提示词） | MIT |
 | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) | Motion-graphics skill pack for Claude Code / Codex — adds MG B-roll to your footage.<br>Claude Code / Codex 运动图形技能包：给成片加 MG B-roll。 | Playwright + ffmpeg | 见原仓库 README（多 skill 子目录） | MIT |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 13 launch-grade motion-graphics skills with frame-by-frame code rendering on HyperFrames, no video models.<br>13 个发布级动效 skill，逐帧代码渲染，HyperFrames 路线，不调用视频模型。 | 代码 / HyperFrames | `npx skills add charlie947/motion-graphics-skills` | MIT |
 | [mileson/chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) | Agent video methodology: storyline, storyboard, audio-visual rhythm and delivery acceptance, outputs finished video + editable project. Samples CC BY 4.0.<br>AI Agent 视频主线/分镜/声画节奏方法论与交付验收，交付成片与可编辑工程。样片 CC BY 4.0。 | 渲染栈未明示；音频提及 Whisper、ACE-Step、HTDemucs | `git clone https://github.com/mileson/chaojifeng-video-design.git` 后放到 Agent 的 skills 目录 | MIT |
@@ -79,11 +82,12 @@ English: [README.en.md](README.en.md)
 ### ② 产品片/成片编辑
 
 <details>
-<summary><b>展开 8 条：用途 / 渲染栈或覆盖模型 / 安装或用法 / 许可证</b></summary>
+<summary><b>展开 9 条：用途 / 渲染栈或覆盖模型 / 安装或用法 / 许可证</b></summary>
 
 | 仓库 | 用途 | 渲染栈 / 覆盖模型 | 安装 / 用法 | License |
 | --- | --- | --- | --- | --- |
 | [browser-use/video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents — structural cuts, captions, color, overlaid animation.<br>用编码 Agent 剪成片：结构精剪、字幕、调色、叠加动画。 | ffmpeg + Remotion / HyperFrames 叠加 + TTS | `npx skills add browser-use/video-use` | MIT |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Shot-by-shot breakdown of live/AI/code/3D/screen-recording footage; outputs a VIDEO.md package plus a remake plan (reverse-engineered prompt per shot, model and batching advice); optional vision model for accuracy.<br>逐镜头拆解实拍/AI/代码/3D/录屏，输出 VIDEO.md 拆解包与复刻方案（逐镜头反推提示词、模型与批次建议）；可接视觉模型提高判定准确率。 | Python CLI + ffmpeg（可选 Gemini/豆包视觉模型） | `claude plugin marketplace add JuneYaooo/rea-video` 后 install；或对 Agent 说 Install 仓库链接 | Apache-2.0 |
 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video-editing skill for coding agents: 41 FFmpeg tools plus an MCP server for cuts, captions, reframing, loudness and platform exports. No cloud, no API key.<br>面向 coding agent 的本地视频编辑 skill，41 个 FFmpeg 工具加 MCP server：剪切、字幕、重构图、响度与平台导出，无云、无 API key。 | FFmpeg + MCP（Claude Code / Cursor / Codex） | `npx ffmpeg-skill setup` | MIT |
 | [FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) | Natural-language intent-driven AI video editing agent built on Python/MoviePy/FFmpeg with LangChain/MCP.<br>自然语言意图驱动的 AI 视频剪辑 agent，Python/MoviePy/FFmpeg + LangChain/MCP。 | Python / MoviePy / FFmpeg / LangChain / MCP | `npx skills add FireRedTeam/FireRed-OpenStoryline --skill openstoryline-install` | Apache-2.0 |
 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | Open-source ChatCut alternative: conversational AI editor that keeps a professional multi-track timeline editable.<br>开源 ChatCut 替代：对话式 AI 剪辑器，专业多轨时间线保持可编辑。 | Agent Skills + MCP + Remotion 渲染 | `npx skills add 0xsline/OpenChatCut` | AGPL-3.0 |
