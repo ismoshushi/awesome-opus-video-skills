@@ -6,7 +6,7 @@ English: [README.en.md](README.en.md)
 
 收两类东西：**视频 Skill**（Claude Code、Codex、通用 agent 都算，要求开源许可证 + 可确认的 `SKILL.md`）和**视频提示词库**（Sora、Veo、可灵、即梦 Seedance、Runway 等模型的提示词合集，只放链接不转载）。每条固定字段：一句话用途、渲染栈或覆盖模型、安装命令或用法、许可证、star 数（2026-12-17 快照，2026-12-18 新增 2 条为当日数）。
 
-## ⚡ 速览全部 40 个（按 star 降序）
+## ⚡ 速览全部 41 个（按 star 降序）
 
 分类：**①** 用代码出片 · **②** 产品片/成片编辑 · **③** 调用外部视频模型 · **④** 提示词库
 
@@ -47,6 +47,7 @@ English: [README.en.md](README.en.md)
 | ① | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 13 个发布级动效 skill，逐帧代码渲染 | 1.0k | MIT |
 | ③ | [smixs/visual-skills](https://github.com/smixs/visual-skills) | AI 导演技能：剪辑理论 + Seedance/Kling/Veo 提示词语法 | 938 | CC-BY-4.0 |
 | ② | [blotato/contentskills](https://github.com/blotato/contentskills) | 内容 skill：做/剪视频、脚本、1000+ 特效、社媒发布 | 857 | MIT |
+| ② | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 用本地素材剪辑视频、生成字幕并渲染 MP4，保留可编辑时间线 | 725 | MIT |
 | ② | [Jaycheng1103/chatgpt-video-editing-skills](https://github.com/Jaycheng1103/chatgpt-video-editing-skills) | 用 ChatGPT/Codex 装 AI 剪辑环境，八步剪短影音 | 658 | MIT |
 | ② | [actionow-ai/vvv](https://github.com/actionow-ai/vvv) | 可复用婚礼视频模板 + Agent Skill，供 25+ 编程 Agent 使用 | 593 | MIT |
 | ① | [mileson/chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) | AI Agent 视频方法论：主线/分镜/声画节奏与交付验收 | 585 | MIT |
@@ -82,7 +83,7 @@ English: [README.en.md](README.en.md)
 ### ② 产品片/成片编辑
 
 <details>
-<summary><b>展开 9 条：用途 / 渲染栈或覆盖模型 / 安装或用法 / 许可证</b></summary>
+<summary><b>展开 10 条：用途 / 渲染栈或覆盖模型 / 安装或用法 / 许可证</b></summary>
 
 | 仓库 | 用途 | 渲染栈 / 覆盖模型 | 安装 / 用法 | License |
 | --- | --- | --- | --- | --- |
@@ -93,6 +94,7 @@ English: [README.en.md](README.en.md)
 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | Open-source ChatCut alternative: conversational AI editor that keeps a professional multi-track timeline editable.<br>开源 ChatCut 替代：对话式 AI 剪辑器，专业多轨时间线保持可编辑。 | Agent Skills + MCP + Remotion 渲染 | `npx skills add 0xsline/OpenChatCut` | AGPL-3.0 |
 | [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | Toolkit for editing video, Reels and Shorts with Codex or Claude Code: 15 skills, transcript-driven editing, 406 motion-graphics cards and HyperFrames templates. Brand assets are not licensed for reuse; see its LICENSE note.<br>用 Codex 或 Claude Code 剪视频、Reels 与 Shorts 的工具包：15 个 skill、逐字稿驱动剪辑、406 张动态图形卡与 HyperFrames 模板。品牌资产不授权复用，见其 LICENSE 说明。 | HyperFrames / FFmpeg | `git clone https://github.com/nateherkai/herk-edit-kit.git` 后 `npm ci && npm run setup` | MIT |
 | [blotato/contentskills](https://github.com/blotato/contentskills) | Content skill set: make and edit video, write scripts, 1000+ effects, social posting; Node/FFmpeg/Python local voice.<br>内容 skill 集：做/剪视频、写脚本、1000+ 特效、社媒发布；Node/FFmpeg/Python 本地语音。 | Node / FFmpeg / Python 本地语音 | `/plugin marketplace add blotato/contentskills` | MIT |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Trim footage, add captions and render MP4 locally from an editable timeline.<br>用本地素材剪辑视频、生成字幕并渲染 MP4，保留可编辑时间线。 | FFmpeg + HyperFrames | `npm install -g @orkas-ai/video-studio; ovs skills --install --target claude` | MIT |
 | [Jaycheng1103/chatgpt-video-editing-skills](https://github.com/Jaycheng1103/chatgpt-video-editing-skills) | Set up an AI editing environment with ChatGPT/Codex and edit short videos in eight steps, on FFmpeg/HyperFrames/ElevenLabs.<br>用 ChatGPT/Codex 装 AI 剪辑环境并八步剪短影音，FFmpeg/HyperFrames/ElevenLabs 路线。 | FFmpeg / HyperFrames / ElevenLabs | `npx skills add Jaycheng1103/chatgpt-video-editing-skills --full-depth` | MIT |
 | [actionow-ai/vvv](https://github.com/actionow-ai/vvv) | Reusable wedding-video templates + agent skill: build once, use across 25+ coding agents, incl. reference-video breakdown rebuilds. Media under MEDIA_LICENSE.md.<br>可复用婚礼视频模板 + Agent Skill：一次构建，供 25+ 编程 Agent 使用，含参考视频拆解重建。媒体另见 MEDIA_LICENSE.md。 | Remotion + ffmpeg | `/plugin install vvv --marketplace actionow-ai/vvv`；或 `npx skills add actionow-ai/vvv` | MIT |
 
